@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+
+<body id="body">
+  
+<!-- nav bar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+        <img src="images/market image.png" class="icon"  alt="">
+        <span>smart market</span>
+    </a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+<button class="btn btn-outline-light ms-3" id="dark" onclick="dark()">🌙</button>
+   <button class="btn btn-outline-light ms-3" id="light" onclick="light()">☀️</button>
+
+    </div>
+  </div>
+</nav>
+
+
+<!-- INTRO -->
+ <div class="container mx-auto">
+
+ 
+
+
+<div class="row">
+<div class="card col-4 my-2 mx-1" style="width: 18rem;">
+  <img src="images/download.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">cornflaces</h5>
+    <p class="card-text">prise: 4$</p>
+    <a href="#" class="btn btn-primary"onclick="add_to_card('cornflaces')">add to card</a>
+  </div>
+</div>
+
+<div class="card col-4 my-2 mx-1" style="width: 18rem; ">
+  <img src="images/download (2).jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">meat</h5>
+    <p class="card-text">prise: 6$ </p>
+    <a href="#" class="btn btn-primary"onclick="add_to_card('meat')">add to card</a>
+  </div>
+</div>
+
+<div class="card col-4 my-2 mx-1" style="width: 18rem;">
+  <img src="images/watermelon.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">watermelon</h5>
+    <p class="card-text">prise: 2$</p>
+    <a href="#" class="btn btn-primary"onclick="add_to_card('watermlon')">add to card</a>
+  </div>
+
+
+  
+</div>
+<div class="card col-4 my-2 mx-1" style="width: 18rem;">
+  <img src="images/watermelon.jpeg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">watermelon</h5>
+    <p class="card-text">prise: 2$</p>
+    <a href="#" class="btn btn-primary"onclick="add_to_card('watermelon')">add to card</a>
+  </div>
+</div>
+</div>
+
+</div>
+
+<!-- footer  -->
+<div class="bg-dark text-center p-3  text-white">
+    © 2026 Smart Super Market – All Rights Reserved
+</div>
+
+ <script src="js/script.js"></script>
+ <script src="js/bootstrap.bundle.js"></script>   
+</body>
+</html>
